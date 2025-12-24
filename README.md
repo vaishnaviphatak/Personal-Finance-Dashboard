@@ -1,41 +1,51 @@
-MyFinance 🎓📊
-MyFinance is a full-stack web application designed to collect, manage, and analyze student-related data in a unified digital platform.
-It helps educational institutions maintain accurate records, support Outcome-Based Education (OBE), and simplify accreditation and reporting processes.
+💰 MyFinance – Personal Finance Dashboard
 
-🚀 Tech Stack
-Frontend: React.js
-Backend: Node.js, Express.js
-Database: MySQL
-ORM: Prisma ORM
-✨ Key Features
-📚 Centralized Student Data Management
-Collects and manages academic, co-curricular, and extracurricular data in a single platform.
+MyFinance is a full-stack personal finance management web application that helps users track income, expenses, savings, and financial growth through an interactive dashboard.
+It provides real-time analytics, budget tracking, and AI-powered recommendations to support smarter financial decisions.
 
-🔄 Real-Time Access & Updates
-Enables students, faculty, and administrators to update and access records in real time.
+🚀 Features
 
-✅ Transparency & Accuracy
-Ensures consistent and accurate student data across departments.
+📊 Finance Dashboard
 
-📑 Easy Report Generation
-Simplifies documentation and report generation for internal reviews and external audits.
+View total balance, income, expenses, and savings at a glance
 
-🎯 Outcome-Based Education (OBE) Support
-Maps student activities and achievements to defined learning outcomes.
+Monthly growth and trend indicators
 
-🏫 Accreditation Assistance
-Helps institutions during accreditation processes and performance evaluations.
+➕ Income & Expense Tracking
 
-🌱 Holistic Student Development
-Provides a comprehensive view of student progress, achievements, and overall growth.
+Add and manage income and expenses easily
 
-🛠️ Use Cases
-Higher Educational Institutions (HEIs)
-Academic Administration
-Accreditation & Audit Preparation
-Student Performance Tracking
-📌 Future Enhancements
-Role-based access control
-Advanced analytics dashboard
-Export reports in multiple formats (PDF, Excel)
-Cloud deployment and scalabili
+Category-wise expense tracking
+
+📈 Analytics & Insights
+
+Income vs Expenses comparison
+
+Spending breakdown by category
+
+Visual charts for better financial understanding
+
+🤖 AI-Powered Recommendations
+
+Personalized budgeting tips based on spending patterns
+
+🔄 Real-Time Updates
+
+Instant updates across dashboard and analytics views
+
+🛠️ Tech Stack
+Frontend
+
+React.js
+
+HTML, CSS, JavaScript
+
+Backend
+
+Node.js
+
+Express.js
+
+Database
+
+MySQL
